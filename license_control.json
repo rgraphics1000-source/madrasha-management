@@ -1,10 +1,12 @@
 {
   "licenses": {
     "UQ-2026-ABC": {
-      "instituteName": "জামিয়া উম্মুলকুরা মসজিদ ও মাদ্রাসা কমপ্লেক্স",
-      "expiresAt": "2027-07-12T00:00:00Z",
-      "blocked": false
-    }
+  "instituteName": "জামিয়া উম্মুলকুরা মসজিদ ও মাদ্রাসা কমপ্লেক্স",
+  "expiresAt": "2027-07-12T00:00:00Z",
+  "blocked": false,
+  "cloudSyncApiKey": "https://rs-smart-campus-default-rtdb.asia-southeast1.firebasedatabase.app",
+  "cloudSyncBinId": "rsc_l3zdogrs"
+}
   },
   "update": {
     "version": "2.7.0",
