@@ -7,10 +7,10 @@
     }
   },
   "update": {
-    "version": "2.5.0",
+    "version": "2.6.0",
     "required": false,
-    "titleBn": "নতুন আপডেট ভার্সন ২.৫.০ পাওয়া গেছে!",
-    "titleEn": "New Update v2.5.0 Available!",
+    "titleBn": "নতুন আপডেট ভার্সন ২.৬.০ পাওয়া গেছে!",
+    "titleEn": "New Update v2.6.0 Available!",
     "descBn": "১. পিসি ও মোবাইলে ক্যাশ বুক সংশোধন ফিচার যুক্ত করা হয়েছে।\n২. বকেয়া বেতন রিপোর্টের ক্র্যাশ সমাধান করা হয়েছে।\n৩. পারফরম্যান্স উন্নত করা হয়েছে।",
     "descEn": "1. Added Cash Book transaction editing features.\n2. Fixed dues report crash issues.\n3. General performance improvements.",
     "downloadLinkPc": "https://drive.google.com/file/d/1FnL68a0T-ywmGDaiRNVtcWhb4D93yhFf/view?usp=sharing",
